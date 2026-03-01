@@ -158,7 +158,7 @@ pub async fn openai_chat_completions_streaming(
                 reasoning_state = 0;
             }
             let maybe_call_id = format!("{}/{}", id.unwrap_or_default(), index.unwrap_or_default());
-            if maybe_call_id != call_id && maybe_call_id.len() >= call_id.len() {
+            if maybe_call_id != call_id {
                 if !function_name.is_empty() {
                     if function_arguments.is_empty() {
                         function_arguments = String::from("{}");
